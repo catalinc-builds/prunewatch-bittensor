@@ -9,7 +9,7 @@ Track: **Developer Tools & Infrastructure** (Track 2)
 
 - GitHub repository: https://github.com/catalinc-builds/prunewatch-bittensor
 - Live dashboard (GitHub Pages, static snapshot at mainnet block 9,833,943): https://catalinc-builds.github.io/prunewatch-bittensor/
-- Demo video (1:55, captioned MP4, GitHub release asset): VIDEO_URL
+- Demo video (1:55, captioned MP4, GitHub release asset): https://github.com/catalinc-builds/prunewatch-bittensor/releases/download/v0.1/prunewatch-demo.mp4
 
 ## Form fields
 
@@ -43,7 +43,7 @@ Target users are miners and validators who pay registration burns and lose them 
 
 **GitHub repository:** https://github.com/catalinc-builds/prunewatch-bittensor
 
-**Demo video:** VIDEO_URL
+**Demo video:** https://github.com/catalinc-builds/prunewatch-bittensor/releases/download/v0.1/prunewatch-demo.mp4
 
 **Prototype:** CLI in the repository; live dashboard at https://catalinc-builds.github.io/prunewatch-bittensor/
 
