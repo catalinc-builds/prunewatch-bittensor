@@ -3,7 +3,7 @@
 Hackathon: 2026 Bittensor Global Hackathon, https://hackquest.io/en/hackathons/2026-Bittensor-Global-Hackathon
 Track: **Developer Tools & Infrastructure** (Track 2)
 
-**Status: NOT submitted.** Final submission closes 19 January 2027, 15:59 UTC+8 (09:59 Bucharest time).
+**Status: NOT submitted.** Final submission closes 19 January 2027, 15:59 UTC (17:59 Bucharest time; the page lists it as 23:59 UTC+8).
 
 ## Links
 
@@ -54,4 +54,4 @@ Target users are miners and validators who pay registration burns and lose them 
 ## Checkpoints
 
 - Checkpoint #1 (project proposal, closed 9 Dec 2026) and #2 (working prototype, closed 25 Dec 2026) were missed.
-- Checkpoint #3 (Build in Public, X post) is open until 15 Jan 2027, 15:59 UTC+8 (09:59 Bucharest). It asks for a post on X from the participant's account with project name, track, a short summary, a visual, and #Bittensor #BittensorHackathon, then the post URL in the Typeform https://xsxo494365r.typeform.com/to/EJg4wU9k. Not done.
+- Checkpoint #3 (Build in Public, X post) is open until 15 Jan 2027, 15:59 UTC (17:59 Bucharest). It asks for a post on X from the participant's account with project name, track, a short summary, a visual, and #Bittensor #BittensorHackathon, then the post URL in the Typeform https://xsxo494365r.typeform.com/to/EJg4wU9k. Not done.
