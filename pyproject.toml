@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prunewatch"
+version = "0.1.0"
+description = "Bittensor deregistration-risk monitor: see which UIDs are next to be pruned, from public chain data."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["bittensor>=11,<12"]
+
+[project.scripts]
+prunewatch = "prunewatch.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prunewatch*"]
